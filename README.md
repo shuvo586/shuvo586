@@ -45,10 +45,3 @@ Shopify apps & storefront work published at **[obarito.com](https://obarito.com)
 ### 🏆 WordPress.org
 
 Core Contributor '22 · Plugin Developer · Theme Developer · Translation Editor '25 · Photo Contributor '23 · Contributing since 2012
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shuvo586&show_icons=true&theme=default&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shuvo586&layout=compact&theme=default&hide_border=true" height="165" />
-</p>
